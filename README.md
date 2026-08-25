@@ -130,8 +130,9 @@ Manage multiple hero slides with titles, subtitles, and featured images directly
 
 ## Requirements
 
-- WordPress 6.7 or higher
-- PHP 7.4 or higher
+- WordPress 6.0 or higher
+- PHP 8.0 or higher
+- Tested up to WordPress 7.1
 
 ---
 
