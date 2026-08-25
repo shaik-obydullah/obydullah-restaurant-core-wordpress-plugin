@@ -16,15 +16,15 @@ Whether you are building a fine-dining site or a casual eatery, this plugin give
 
 ### Admin Dashboard
 
-![Admin Dashboard](media/Main.png)
+![Admin Dashboard](screenshots/Main.png)
 
 A central dashboard with quick-access cards for every section: Hero Slider, Chef's Special, Menu, Testimonials, Opening Hours, Reservations, Footer, About, and Contact.
 
 ### Hero Slider Banners
 
-| Banner Style 1                                            | Banner Style 2                                            |
-| --------------------------------------------------------- | --------------------------------------------------------- |
-| ![Banner With Feature 1](media/Banner_With_Feature_1.png) | ![Banner With Feature 2](media/Banner_With_Feature_2.jpg) |
+| Banner Style 1                                                  | Banner Style 2                                                  |
+| --------------------------------------------------------------- | --------------------------------------------------------------- |
+| ![Banner With Feature 1](screenshots/Banner_With_Feature_1.png) | ![Banner With Feature 2](screenshots/Banner_With_Feature_2.jpg) |
 
 Manage multiple hero slides with titles, subtitles, and featured images directly from the WordPress admin.
 
