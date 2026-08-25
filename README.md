@@ -3,7 +3,7 @@
 > A lightweight WordPress plugin that powers restaurant websites with custom post types, menu management, and a built-in reservation system.
 
 [![WordPress Plugin Version](https://img.shields.io/wordpress/plugin/v/obydullah-restaurant-core.svg)](https://wordpress.org/plugins/obydullah-restaurant-core/)
-[![WordPress Tested Up To](https://img.shields.io/wordpress/v/obydullah-restaurant-core.svg)](https://wordpress.org/plugins/obydullah-restaurant-core/)
+[![WordPress Tested Up To](https://img.shields.io/badge/tested%20up%20to-7.1-blue.svg)](https://wordpress.org/plugins/obydullah-restaurant-core/)
 [![License](https://img.shields.io/badge/license-GPLv2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 **Obydullah Restaurant Core** is the official companion plugin for the [Obydullah Restaurant](https://wordpress.org/themes/obydullah-restaurant/) WordPress theme. It provides everything a restaurant website needs behind the scenes, custom post types for menus, testimonials, opening hours, reservations, and more, all managed from a clean admin dashboard.
