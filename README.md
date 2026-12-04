@@ -1,14 +1,15 @@
 # Obydullah Restaurant Core
 
-> A lightweight WordPress plugin that powers restaurant websites with custom post types, menu management, and a built-in reservation system.
+[![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-restaurant-core/)
+![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv2-orange)
+![Version](https://img.shields.io/badge/Version-1.0.0-informational)
 
-[![WordPress Plugin Version](https://img.shields.io/wordpress/plugin/v/obydullah-restaurant-core.svg)](https://wordpress.org/plugins/obydullah-restaurant-core/)
-[![WordPress Tested Up To](https://img.shields.io/badge/tested%20up%20to-7.1-blue.svg)](https://wordpress.org/plugins/obydullah-restaurant-core/)
-[![License](https://img.shields.io/badge/license-GPLv2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
+A lightweight WordPress plugin that powers restaurant websites with custom post types, menu management, and a built-in reservation system. It provides everything a restaurant website needs behind the scenes, custom post types for menus, testimonials, opening hours, reservations, and more, all managed from a clean admin dashboard. Whether you are building a fine-dining site or a casual eatery, this plugin gives you the content structure without bloat. It follows WordPress coding standards, is translation-ready, and works seamlessly with the companion theme or any other restaurant theme with minor adjustments.
 
-**Obydullah Restaurant Core** is the official companion plugin for the [Obydullah Restaurant](https://wordpress.org/themes/obydullah-restaurant/) WordPress theme. It provides everything a restaurant website needs behind the scenes, custom post types for menus, testimonials, opening hours, reservations, and more, all managed from a clean admin dashboard.
-
-Whether you are building a fine-dining site or a casual eatery, this plugin gives you the content structure without bloat. It follows WordPress coding standards, is translation-ready, and works seamlessly with the companion theme or any other restaurant theme with minor adjustments.
+- **Version:** 1.0.0
+- **Requires:** WordPress 6.5+, PHP 8.0+
 
 ---
 
@@ -128,14 +129,6 @@ Manage multiple hero slides with titles, subtitles, and featured images directly
 
 ---
 
-## Requirements
-
-- WordPress 6.0 or higher
-- PHP 8.0 or higher
-- Tested up to WordPress 7.1
-
----
-
 ## Frequently Asked Questions
 
 **Is this plugin required?**
@@ -153,7 +146,6 @@ Yes, it includes an AJAX-powered reservation system backed by a custom database 
 
 - [Live Project Page](https://obydullah.com/project/obydullah-restaurant-core-wordpress-plugin)
 - [WordPress Plugin Page](https://wordpress.org/plugins/obydullah-restaurant-core/)
-- [Obydullah Restaurant Theme](https://wordpress.org/themes/obydullah-restaurant/)
 
 ---
 
